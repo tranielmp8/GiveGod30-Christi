@@ -1,0 +1,44 @@
+/* ─── Google Fonts ─────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Felipa&family=Imperial+Script&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+/* ─── ETO Brand CSS Variables ──────────────────────────────── */
+:root {
+	/* Brand palette */
+	--color-blush: #e9c2b8;
+	--color-rose: #d49c8b;
+	--color-gold: #bf965e;
+	--color-sage: #87965e;
+	--color-teal-lt: #879d8e;
+	--color-teal: #446a68;
+	--color-teal-dk: #346a68;
+	--color-dark: #343435;
+
+	/* Semantic aliases */
+	--color-primary: #446a68;
+	--color-primary-lt: #879d8e;
+	--color-accent: #bf965e;
+	--color-text: #343435;
+	--color-muted: #87965e;
+	--color-surface: #ffffff;
+	--color-bg: #fdf8f6;
+	--color-border: #e9c2b8;
+}
+
+/* ─── Tailwind v4 Theme Tokens ─────────────────────────────── */
+@theme {
+  --font-display: 'Playfair', Georgia, serif;
+  --font-script:  'Imperial Script', cursive;
+  --font-sans:    'Montserrat', system-ui, sans-serif;
+
+	/* Expose brand colors as Tailwind utilities */
+	--color-blush: #e9c2b8;
+	--color-rose: #d49c8b;
+	--color-gold: #bf965e;
+	--color-sage: #87965e;
+	--color-teal-lt: #879d8e;
+	--color-teal: #446a68;
+	--color-teal-dk: #346a68;
+	--color-dark: #343435;
+	--color-eto-bg: #fdf8f6;
+	--color-surface: #ffffff;
+}
